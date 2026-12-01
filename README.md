@@ -8,7 +8,7 @@
 - Updates Strobe Features to improve performance
 - Thermal Information Update
 
-Please Note: Software versioning standards have changed. Formerly, software versions corresponded to date of release, as written below. Software versions are now ordered numerically, as written above.
+*Please Note: Software versioning standards have changed. Formerly, software versions corresponded to date of release, as written below. Software versions are now ordered numerically, as written above.*
 
 [V1.260724 - COLORado PXL Curve 1](https://github.com/Chauvet-Pro/COLORADOPXLCURVE1/blob/ac7d77f00e2108a85ad816a57276258b8d85bd53/Firmware/V1.00.003-260724-2.zip)
 
